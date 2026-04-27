@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Reserva - Hotel Paraíso</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <div class="logo-area">
+            <img src="imagens/loho.png" alt="Logo Hotel Paraíso" class="main-logo">
+            <span class="brand-name">HOTEL PARAÍSO</span>
+        </div>
+        <nav class="menu">
+            <a href="index.html">HOME</a>
+            <a href="quartos.html">QUARTOS</a>
+            <a href="reservas.html" class="active">RESERVAS</a>
+        </nav>
+        <div class="user-access">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span><a href="login.html">Faça Login ou Cadastre-se</a></span>
+        </div>
+    </div>
+</header>
+
+<main class="container reservation-main">
+    <div class="page-header-styled">
+        <h1>FINALIZE SUA RESERVA</h1>
+        <div class="underline"></div>
+    </div>
+
+    <div class="reservation-grid">
+        <form class="reservation-form">
+            <div class="form-section">
+                <h3><i class="fa-solid fa-user"></i> DADOS PESSOAIS</h3>
+                <div class="row">
+                    <div class="input-group">
+                        <label>Nome Completo</label>
+                        <input type="text" placeholder="Digite seu nome completo">
+                    </div>
+                    <div class="input-group">
+                        <label>E-mail</label>
+                        <input type="email" placeholder="Digite seu e-mail">
+                    </div>
+                    <div class="input-group">
+                        <label>Telefone</label>
+                        <input type="text" placeholder="(00) 00000 - 0000">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3><i class="fa-solid fa-calendar-days"></i> DATAS DA ESTADIA</h3>
+                <div class="row">
+                    <div class="input-group">
+                        <label>Check - In</label>
+                        <input type="date">
+                    </div>
+                    <div class="input-group">
+                        <label>Check - Out</label>
+                        <input type="date">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3><i class="fa-solid fa-users"></i> HÓSPEDES</h3>
+                <div class="row">
+                    <div class="input-group">
+                        <label>Adulto</label>
+                        <input type="number" value="2">
+                    </div>
+                    <div class="input-group">
+                        <label>Criança</label>
+                        <input type="number" value="0">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3><i class="fa-solid fa-bed"></i> TIPO DE QUARTO</h3>
+                <select class="full-input">
+                    <option>Suíte Brisa do Mar</option>
+                    <option>Suíte Oceano</option>
+                    <option>Suíte Pôr do Sol</option>
+                </select>
+            </div>
+
+            <div class="form-section">
+                <h3><i class="fa-solid fa-credit-card"></i> FORMA DE PAGAMENTO</h3>
+                <div class="payment-options">
+                    <label class="payment-card">
+                        <input type="radio" name="pay" checked>
+                        <i class="fa-solid fa-credit-card"></i>
+                        <span>Cartão de crédito<br><small>Pague em até 12x</small></span>
+                    </label>
+                    <label class="payment-card">
+                        <input type="radio" name="pay">
+                        <i class="fa-brands fa-pix"></i>
+                        <span>PIX<br><small>Pagamento instantâneo</small></span>
+                    </label>
+                    <label class="payment-card">
+                        <input type="radio" name="pay">
+                        <i class="fa-solid fa-money-bill-1-wave"></i>
+                        <span>Dinheiro<br><small>Pagamento na chegada</small></span>
+                    </label>
+                </div>
+            </div>
+        </form>
+
+        <aside class="reservation-summary">
+            <div class="summary-card">
+                <img src="imagens/hotel-brisa-praia01.jpg" alt="Suíte Brisa">
+                <div class="summary-header">
+                    <h4>Suíte Brisa do Mar</h4>
+                    <p>Vista para o mar | Cama king size | Wi-Fi | Ar-condicionado</p>
+                    <span class="price-tag">R$ 500,00 / noite</span>
+                </div>
+                <hr>
+                <div class="summary-details">
+                    <p><span>Check-in</span> <span>12/06/2026</span></p>
+                    <p><span>Check-out</span> <span>15/06/2026</span></p>
+                    <p><span>Nº de noites</span> <span>3 noites</span></p>
+                    <p><span>Hóspedes</span> <span>2 adultos, 0 crianças</span></p>
+                </div>
+                <hr>
+                <div class="summary-total">
+                    <p>Valor por noite <span>R$ 500,00</span></p>
+                    <p>Total de noites <span>3</span></p>
+                    <h3 class="final-price">Valor total <span>R$ 1.500,00</span></h3>
+                </div>
+                <div class="cancel-alert">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p>Cancelamento gratuito até 48h antes do check-in.</p>
+                </div>
+                <button class="btn-confirm" onclick="abrirConfirmacao()">Confirmar Reserva</button>
+                <p class="login-alert">Você precisa estar logado para finalizar a reserva. <a href="#">Fazer Login</a></p>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<div id="modalConfirmacao" class="modal" style="display: none;">
+    <div class="modal-content modal-sucesso">
+        <div class="modal-body-sucesso">
+            <i class="fa-solid fa-circle-check icon-sucesso"></i>
+            <h2>Reserva Confirmada com Sucesso!</h2>
+            <div class="underline-gold"></div>
+            <p>Agradecemos por escolher o <strong>Hotel Paraíso</strong>.</p>
+            <p class="txt-detalhes">Os detalhes da sua estadia e o voucher de check-in foram enviados para o e-mail cadastrado. Por favor, verifique também sua caixa de spam.</p>
+            
+            <div class="info-adicional">
+                <p>📍 Rua da Praia, 2026 - Ubatuba, SP</p>
+                <p>📞 Suporte: +55 11 91111-2222</p>
+            </div>
+
+            <button class="btn-voltar-home" onclick="window.location.href='index.html'">VOLTAR PARA A HOME</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function abrirConfirmacao() {
+        document.getElementById('modalConfirmacao').style.display = 'flex';
+    }
+</script>
+
+</body>
+</html>

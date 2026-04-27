@@ -1,0 +1,977 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+.header {
+    background-color: #1f3552;
+    color: white;
+    padding: 10px 0;
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.main-logo {
+    height: 110px; /* Maior que o header para vazar */
+    margin-top: 30px;
+    filter: drop-shadow(0 4px 5px rgba(0,0,0,0.3));
+}
+
+.brand-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.menu a.active {
+    color: gold;
+    border-bottom: 2px solid gold;
+}
+
+/* Remove a cor roxa e define a cor padrão do link */
+.user-access a, 
+.user-access a:visited {
+    color: #ffffff; /* Mantém branco, mesmo após visitado */
+    text-decoration: none; /* Remove o sublinhado se desejar */
+}
+
+/* Opcional: muda a cor apenas quando passar o mouse */
+.user-access a:hover {
+    color: #f1c40f; /* Cor dourada ao passar o mouse */
+}
+
+/* SEARCH BAR OVERLAP */
+.search-section {
+    background-color: #ffffff;
+    padding-bottom: 20px;
+}
+
+.search-bar {
+    background: rgb(201, 169, 110);
+    display: flex;
+    padding: 15px;
+    border-radius: 8px;
+    border: 3px solid gold;
+    gap: 15px;
+    transform: translateY(35px); /* Faz a barra ficar metade fora do azul */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+   margin-left:50;
+}
+
+.search-field {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.search-field label {
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+    text-align: center;
+}
+
+.search-field input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.btn-search {
+    background: #ffffff; /* Dourado escuro do figma */
+    border: none;
+    color: rgb(0, 0, 0);
+    padding: 0 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* BANNER & TITLES */
+.welcome-title {
+    text-align: center;
+    margin: 80px 0 20px 0;
+    font-size: 2.2rem;
+    color: #111;
+}
+
+.banner {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* CAROUSEL SEÇÃO */
+.rooms-carousel {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.carousel-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #1f3552; /* Fundo azul do carousel no wireframe */
+    padding: 30px 10px;
+    border-radius: 4px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+}
+
+.room-card {
+    background: white;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 4px solid gold; /* Borda dourada do card no figma */
+}
+
+.room-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.room-info {
+    padding: 15px;
+}
+
+.room-info p {
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.btn-more {
+    width: 100%;
+    padding: 10px;
+    background: white;
+    border: 2px solid #ccc;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-arrow {
+    background: none;
+    border: none;
+    font-size: 2.5rem;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #1f3552;
+    color: white;
+    padding: 50px 0;
+    border-top: 2px solid #333;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer-col h3, .footer-col h4 {
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.footer-col p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    font-size: 1.5rem;
+}
+
+.secure-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.secure-box i {
+    font-size: 2rem;
+}
+
+/* RESPONSIVIDADE BÁSICA */
+@media (max-width: 900px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .cards-container { flex-direction: column; }
+    .search-bar { flex-direction: column; transform: translateY(0); }
+    .header { height: auto; padding: 20px; }
+}
+
+/* ... (Mantenha o CSS anterior de Header e Footer) ... */
+
+.page-title {
+    text-align: center;
+    margin: 100px 0 40px;
+    font-size: 2.5rem;
+    text-decoration: underline;
+    letter-spacing: 3px;
+}
+
+.category-group {
+    margin-bottom: 60px;
+}
+
+.category-title {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 10px;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* Faixa azul que segura os cards */
+.blue-shelf {
+    background-color: #1f3552;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    border-radius: 4px;
+    flex-wrap: wrap; /* Para mobile não quebrar */
+}
+
+/* Cards da página de quartos */
+.card-rooms {
+    background: white;
+    width: 320px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 3px solid #f1c40f; /* Borda dourada do wireframe */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.card-rooms img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    padding: 10px; /* Espaço branco interno do wireframe */
+}
+
+.card-details {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-details p {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.btn-view {
+    width: 80%;
+    padding: 8px;
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-view:hover {
+    background-color: #f1f1f1;
+}
+
+/* Ajuste Responsivo */
+@media (max-width: 768px) {
+    .blue-shelf {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* PÁGINA DE RESERVAS */
+.reservation-main { padding-bottom: 50px; }
+.subtitle { text-align: center; color: #666; margin-bottom: 40px; }
+
+.reservation-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.form-section {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.form-section h3 {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    color: #1f3552;
+}
+
+.row { display: flex; gap: 15px; flex-wrap: wrap; }
+.input-group { flex: 1; min-width: 200px; display: flex; flex-direction: column; }
+.input-group label { font-size: 0.8rem; margin-bottom: 5px; font-weight: bold; }
+.input-group input, .full-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.payment-options {
+    display: flex;
+    gap: 10px;
+}
+
+.payment-card {
+    flex: 1;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.8rem;
+}
+
+.payment-card input { accent-color: #c5a66b; }
+
+/* RESUMO DA RESERVA */
+.summary-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    position: sticky;
+    top: 20px;
+}
+
+.summary-card img { width: 100%; border-radius: 8px; margin-bottom: 15px; }
+.summary-header h4 { color: #1f3552; margin-bottom: 5px; }
+.summary-header p { font-size: 0.75rem; color: #666; margin-bottom: 10px; }
+.price-tag { color: #c5a66b; font-weight: bold; }
+
+.summary-details p, .summary-total p {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    margin: 10px 0;
+}
+
+.final-price {
+    display: flex;
+    justify-content: space-between;
+    color: #c5a66b;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.cancel-alert {
+    background: #e8f4fd;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    gap: 10px;
+    font-size: 0.75rem;
+    margin: 20px 0;
+}
+
+.btn-confirm {
+    width: 100%;
+    padding: 15px;
+    background: #c5a66b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.login-alert { font-size: 0.7rem; text-align: center; margin-top: 10px; color: #888; }
+
+@media (max-width: 900px) {
+    .reservation-grid { grid-template-columns: 1fr; }
+}
+
+/* ESTILOS DA PÁGINA DE LOGIN */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    padding: 40px 20px;
+    background-color: #ffffff;
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-header h1 {
+    font-size: 2rem;
+    color: #000;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.login-header .underline {
+    width: 150px;
+    height: 3px;
+    background-color: #f1c40f; /* Cor dourada do wireframe */
+    margin: 10px auto;
+}
+
+.login-card {
+    background-color: #1f3552; /* Azul marinho padrão */
+    width: 100%;
+    max-width: 450px;
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    color: white;
+    text-align: center;
+}
+
+.login-field {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-field label {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.login-field input {
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 15px;
+    background-color: #c5a66b; /* Dourado escuro do botão */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+.btn-login:hover {
+    background-color: #a88d5a;
+}
+
+.signup-link {
+    margin-top: 25px;
+    font-size: 0.85rem;
+    color: #ccc;
+}
+
+.signup-link a {
+    color: #f1c40f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* Ajuste Responsivo */
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 20px;
+    }
+}
+/* ESTILO PADRONIZADO PARA TÍTULOS (IGUAL AO LOGIN) */
+.page-header-styled {
+    text-align: center;
+    margin-top: 100px; /* Espaço para não ficar colado na barra de busca */
+    margin-bottom: 40px;
+}
+
+.page-header-styled h1 {
+    font-size: 2.2rem;
+    color: #000; /* Cor preta conforme o login */
+    letter-spacing: 2px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.page-header-styled .underline {
+    width: 150px;       /* Largura da linha */
+    height: 3px;        /* Espessura da linha */
+    background-color: #f1c40f; /* Amarelo/Dourado do Login */
+    margin: 10px auto;  /* Centraliza a linha */
+}
+
+/* tela de cadastro */
+
+/* ESTILOS DA PÁGINA DE CADASTRO */
+.signup-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+}
+
+.signup-card {
+    background-color: #1f3552; /* Azul escuro do tema */
+    width: 100%;
+    max-width: 800px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    color: white;
+}
+
+.card-section-title {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas */
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 0.9rem;
+}
+
+.btn-signup-confirm {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: 30px auto 0;
+    padding: 15px;
+    background-color: #c5a66b; /* Dourado do botão de confirmação */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-signup-confirm:hover {
+    background-color: #a88d5a;
+}
+
+/* Responsividade para telas menores (celulares) */
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* botão finalizar cadastro*/
+
+.signup-link a, 
+.signup-link a:visited,
+.btn-signup-confirm,
+a:visited {
+    color: #ffffff !important; /* Força a cor branca */
+    text-decoration: none;      /* Remove o sublinhado */
+}
+
+/* Caso queira mudar a cor quando passar o mouse */
+.signup-link a:hover {
+    color: #f1c40f !important; /* Cor azul escuro ao passar o mouse */
+}
+/* fim */
+
+/* Fundo do Modal (ocupa a tela toda) */
+.modal {
+    display: none; /* Escondido por padrão */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Fundo escuro semitransparente */
+    backdrop-filter: blur(3px); /* Efeito de desfoque no fundo */
+}
+
+/* Caixa Branca Central */
+.modal-content {
+    background-color: #f8f9ff;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Botão de Voltar (Seta) */
+.close-button {
+    position: absolute;
+    left: 20px;
+    top: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #5a4db2;
+}
+
+.modal-body h3 {
+    margin-top: 30px;
+    color: #1f3552;
+    font-size: 1.2rem;
+}
+
+.features-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    text-align: left;
+    display: inline-block;
+}
+
+.features-list li {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.dot { color: #5a4db2; margin-right: 10px; }
+
+/* Botão Selecionar dentro do Modal */
+.btn-selecionar {
+    background-color: #c5a66b;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Fundo escuro */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+/* Caixa branca do modal */
+.modal-content {
+    background-color: #f8f9ff;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.close-button {
+    position: absolute;
+    left: 15px;
+    top: 10px;
+    font-size: 25px;
+    cursor: pointer;
+    color: #5a4db2;
+}
+
+.features-list {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.features-list li::before {
+    content: "•";
+    color: #5a4db2;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.btn-selecionar {
+    background-color: #c5a66b;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-confirmar {
+    background-color: #c5a66b;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Fundo do Modal */
+.modal-overlay {
+    display: none; /* Começa escondido */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Caixa Branca */
+.modal-container {
+    background: white;
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-header-sucesso i {
+    font-size: 50px;
+    color: #28a745;
+    margin-bottom: 15px;
+}
+
+.modal-body h2 {
+    color: #002b5c;
+    margin-bottom: 10px;
+}
+
+.email-msg {
+    font-size: 14px;
+    color: #666;
+    margin: 15px 0;
+}
+
+.btn-final {
+    background-color: #c5a66b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Botões "Ver mais" dos cards de quartos */
+.card-details .btn-ver-mais,
+.card-rooms button,
+button.btn-ver-mais {
+    display: block; /* Ocupa a largura disponível */
+    width: auto;
+    margin: 10px auto; /* Centraliza */
+    padding: 10px 20px;
+    background-color: #c5a66b; /* Dourado/Bege do seu layout */
+    color: white; /* Texto branco */
+    border: none; /* Remove borda padrão feia */
+    border-radius: 8px; /* Arredonda */
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease; /* Efeito suave no hover */
+}
+
+/* Efeito ao passar o mouse */
+.card-details .btn-ver-mais:hover,
+button.btn-ver-mais:hover {
+    background-color: #a88e58; /* Um dourado um pouco mais escuro */
+}
+/* FUNDO DO MODAL (ESCURO E CENTRALIZADO) */
+.modal,
+.modal-overlay {
+    display: none; /* Começa escondido */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Fundo escuro semitransparente */
+    z-index: 10000; /* Garante que fica por cima de tudo */
+    justify-content: center; /* Centraliza horizontal */
+    align-items: center; /* Centraliza vertical */
+}
+
+/* CAIXA BRANCA DO MODAL (FORMATO DA IMAGE_8.PNG, MAS COM ESTILO) */
+.modal-content.modal-sucesso {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 20px; /* Borda bem arredondada, como no site */
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3); /* Sombra suave */
+    position: relative;
+    color: #333;
+}
+
+/* ÍCONES E TEXTOS DO MODAL DE SUCESSO */
+.icon-sucesso {
+    font-size: 50px;
+    color: #28a745; /* Verde de sucesso */
+    margin-bottom: 20px;
+}
+
+.modal-sucesso h2 {
+    color: #002b5c; /* Azul escuro do hotel */
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.txt-detalhes {
+    font-size: 0.95rem;
+    color: #666;
+    margin: 15px 0 25px;
+    line-height: 1.5;
+}
+
+.info-adicional {
+    background-color: #f8f9fa; /* Fundo cinza clarinho para destacar */
+    padding: 20px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+    text-align: left; /* Alinha os contatos à esquerda */
+    color: #444;
+}
+
+.info-adicional p {
+    margin-bottom: 8px;
+}
+
+/* BOTÃO "VOLTAR PARA A HOME" (ESTILO DO SITE) */
+.btn-voltar-home {
+    background-color: #002b5c; /* Azul escuro */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px; /* Arredondado */
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%; /* Ocupa a largura toda da caixa branca */
+}
+
+.btn-voltar-home:hover {
+    background-color: #c5a66b; /* Fica dourado ao passar o mouse */
+}
+

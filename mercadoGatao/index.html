@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercadinho do Gatão</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="container flex-header">
+                <div class="logo"><img src="imagens/logo.png" alt="Mercadinho do Gatão">
+                    <span>MERCADINHO DO GATÃO</span>
+                </div>
+                <div class="user-menu">
+                    <div class="auth-btn" id="loginTrigger">
+                        <i class="fa-regular fa-circle-user"></i>
+                        <div>
+                            <small>Bem-vindo</small>
+                            <span>Entre ou cadastre-se</span>
+                        </div>
+                    </div>
+                    <div class="cart-btn">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span id="cartCount">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="nav-bar">
+            <div class="container">
+                <ul class="nav-links">
+                    <li><a href="#" class="active" onclick="togglePage('home')">Início</a></li>
+                    <li><a href="#" onclick="togglePage('produtos')">Produtos</a></li>
+                    <li><a href="#" onclick="togglePage('contato')">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="search-section">
+            <div class="container search-box">
+                <input type="text" placeholder="Buscar Produtos...">
+                <button>Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="main-banner">
+            <div class="banner-content">
+                </div>
+            </div>
+        </section>
+
+        <section class="product-shelf">
+            <h2 class="section-title">MAIS VENDIDOS</h2>
+            <div class="grid-products" id="maisVendidos">
+                </div>
+        </section>
+
+        <section class="product-shelf">
+            <h2 class="section-title">OFERTAS</h2>
+            <div class="grid-products" id="ofertas">
+                <img src="imagens/pãofrances.jpeg">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>Formas de pagamento</h4>
+                <div class="payment-icons">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-solid fa-qrcode"></i> </div>
+            </div>
+            <div class="footer-col">
+                <h4>Atendimentos</h4>
+                <ul>
+                    <li>Meus Pedidos</li>
+                    <li>Contatos</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Redes sociais</h4>
+                <div class="social-icons">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

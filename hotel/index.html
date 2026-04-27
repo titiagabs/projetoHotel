@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Paraíso</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <div class="logo-area">
+            <img src="imagens/loho.png" alt="Logo Hotel Paraíso" class="main-logo">
+            <span class="brand-name">HOTEL PARAÍSO</span>
+        </div>
+        <nav class="menu">
+            <a href="index.html" class="active">HOME</a>
+            <a href="quartos.html">QUARTOS</a>
+            <a href="reservas.html">RESERVAS</a>
+        </nav>
+        <div class="user-access">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span><a href="login.html">Faça Login ou Cadastre-se</a></span>
+        </div>
+    </div>
+</header>
+
+<section class="search-section">
+    <div class="container">
+        <div class="search-bar">
+            <div class="search-field">
+                <label>Data check-in</label>
+                <input type="date">
+            </div>
+            <div class="search-field">
+                <label>Data Check-out</label>
+                <input type="date">
+            </div>
+            <div class="search-field">
+                <label>Adulto - criança</label>
+                <input type="text" placeholder="2 Adultos - 0 Crianças">
+            </div>
+            <button class="btn-search">Buscar</button>
+        </div>
+    </div>
+</section>
+
+<main>
+    <div class="page-header-styled">
+        <h1>BEM-VINDO AO HOTEL PARAÍSO</h1>
+        <div class="underline"></div>
+    </div>
+
+    <div class="banner">
+        <img src="imagens/faixada.png" alt="Fachada Hotel">
+    </div>
+
+    <section class="rooms-carousel">
+        <div class="container">
+            <h2 class="section-title">ALGUNS DOS NOSSOS QUARTOS MAIS POPULARES</h2>
+            <div class="carousel-wrapper">
+                <button class="nav-arrow left">&#10094;</button>
+                <div class="cards-container">
+                    <div class="room-card">
+                        <img src="imagens/image-recife-recife-praia-hotel-19.jpeg" alt="Suíte Brisa">
+                        <div class="room-info">
+                            <p>QUARTO BRISA DO MAR — R$500/NOITE</p>
+                            <button class="btn-more" onclick="selecionarQuarto('Brisa do Mar')">Ver mais</button>
+                        </div>
+                    </div>
+                    <div class="room-card">
+                        <img src="imagens/Brisa-Janeiro-2020-KAIO-FRAGOSO-19-Grande.webp" alt="Suíte Oceano">
+                        <div class="room-info">
+                            <p>SUÍTE OCEANO — R$300/NOITE</p>
+                            <button class="btn-more" onclick="selecionarQuarto('Oceano')">Ver mais</button>
+                        </div>
+                    </div>
+                    <div class="room-card">
+                        <img src="imagens/images.jpeg" alt="Suíte Pôr do Sol">
+                        <div class="room-info">
+                            <p>SUÍTE PÔR DO SOL — R$250/NOITE</p>
+                            <button class="btn-more" onclick="selecionarQuarto('Pôr do Sol')">Ver mais</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="nav-arrow right">&#10095;</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

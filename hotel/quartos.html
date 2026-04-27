@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quartos - Hotel Paraíso</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <div class="logo-area">
+            <img src="imagens/loho.png" alt="Logo Hotel Paraíso" class="main-logo">
+            <span class="brand-name">HOTEL PARAÍSO</span>
+        </div>
+        <nav class="menu">
+            <a href="index.html">HOME</a> 
+            <a href="quartos.html" class="active">QUARTOS</a>
+            <a href="reservas.html">RESERVAS</a>
+        </nav>
+        <div class="user-access">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span><a href="login.html">Faça Login ou Cadastre-se</a></span>
+        </div>
+    </div>
+</header>
+
+<section class="search-section">
+    <div class="container">
+        <div class="search-bar">
+            <div class="search-field"><label>Data check-in</label><input type="date"></div>
+            <div class="search-field"><label>Data Check-out</label><input type="date"></div>
+            <div class="search-field"><label>Adulto - criança</label><input type="text" placeholder="2 Adultos - 0 Crianças"></div>
+            <button class="btn-search">Buscar</button>
+        </div>
+    </div>
+</section>
+
+<main class="container">
+    <div class="page-header-styled">
+        <h1>QUARTOS</h1>
+        <div class="underline"></div>
+    </div>
+
+    <section class="category-group">
+        <h2 class="category-title">QUARTOS POPULARES</h2>
+        <div class="blue-shelf">
+            <div class="card-rooms">
+                <img src="imagens/hotel-brisa-praia01.jpg">
+                <div class="card-details">
+                    <p>QUARTO BRISA DO MAR — R$500/NOITE</p>
+                    <button class="btn-ver-mais" onclick="abrirModal()">Ver mais</button>
+                </div>
+            </div>
+            <div class="card-rooms">
+                <img src="imagens/image-recife-recife-praia-hotel-19.jpeg">
+                <div class="card-details">
+                    <p>QUARTO OCEANO — R$300/NOITE</p>
+                    <button class="btn-ver-mais" onclick="abrirModal()">Ver mais</button>
+                </div>
+            </div>
+            <div class="card-rooms">
+                <img src="imagens/imagem2.jpeg">
+                <div class="card-details">
+                    <p>QUARTO PÔR DO SOL — R$250/NOITE</p>
+                    <button class="btn-ver-mais" onclick="abrirModal()">Ver mais</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-group">
+        <h2 class="category-title">QUARTOS EXCLUSIVOS</h2>
+        <div class="blue-shelf">
+            <div class="card-rooms">
+                <img src="imagens/imagem3.jpeg">
+                <div class="card-details">
+                    <p>QUARTO BRISA DO MAR — R$500/NOITE</p>
+                    <button class="btn-ver-mais" onclick="abrirModal()">Ver mais</button>
+                </div>
+            </div>
+            <div class="card-rooms">
+                <img src="imagens/imagem5.jpeg">
+                <div class="card-details">
+                    <p>QUARTO OCEANO — R$300/NOITE</p>
+                    <button class="btn-ver-mais" onclick="abrirModal()">Ver mais</button>
+                </div>
+            </div>
+            <div class="card-rooms">
+                <img src="imagens/images.jpeg">
+                <div class="card-details">
+                    <p>QUARTO PÔR DO SOL — R$250/NOITE</p>
+                    <button class="btn-ver-mais" onclick="abrirModal()">Ver mais</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="category-group">
+        <h2 class="category-title">SUÍTES LUXUOSAS</h2>
+        <div class="blue-shelf">
+            <div class="card-rooms">
+                <img src="imagens/imagem6.webp">
+                <div class="card-details">
+                    <p>SUÍTE BRISA DO MAR — R$500/NOITE</p>
+                    <button class="btn-ver-mais" onclick="abrirModal()">Ver mais</button>
+                </div>
+            </div>
+            <div class="card-rooms">
+                <img src="imagens/imagem7.jpeg">
+                <div class="card-details">
+                    <p>SUÍTE OCEANO — R$300/NOITE</p>
+                    <button class="btn-ver-mais" onclick="abrirModal()">Ver mais</button>
+                </div>
+            </div>
+            <div class="card-rooms">
+                <img src="imagens/imagem8.jpeg">
+                <div class="card-details">
+                    <p>SUÍTE PÔR DO SOL — R$250/NOITE</p>
+                    <button class="btn-ver-mais" onclick="abrirModal()">Ver mais</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-col">
+            <h3>HOTEL PARAÍSO</h3>
+            <p>Seu refúgio à beira-mar. Conforto e qualidade esperam por você.</p>
+        </div>
+        <div class="footer-col">
+             <h4>CONTATO</h4>
+            <p>📞 +55 11 91111-2222</p>
+            <p>📧 hotelparaiso@outlook.com.br</p>
+            <p>📍 Rua da Praia, 2026 - Ubatuba, SP</p>
+        </div>
+        <div class="footer-col">
+            <h4>REDES SOCIAIS</h4>
+            <div class="social-icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-whatsapp"></i>
+                <i class="fa-brands fa-facebook"></i>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>PAGAMENTO SEGURO</h4>
+            <div class="secure-box"><i class="fa-solid fa-shield-halved"></i><p>Dados protegidos.</p></div>
+        </div>
+    </div>
+</footer>
+
+<div id="modalQuarto" class="modal">
+    <div class="modal-content">
+        <span class="close-button" onclick="fecharModal()">&larr;</span>
+        
+        <div class="modal-body">
+            <h3>Quarto Brisa do Mar</h3>
+            <ul class="features-list">
+                <li>Vista para o mar</li>
+                <li>Cama king size</li>
+                <li>Ar-condicionado</li>
+                <li>Wi-Fi</li>
+                <li>Varanda privativa</li>
+                <li>Ideal para descanso</li>
+            </ul>
+            <a href="reservas.html?quarto=Brisa do Mar">
+                <button class="btn-selecionar">SELECIONAR</button>
+            </a>
+        </div>
+    </div>
+</div>
+
+<script>
+    function abrirModal() {
+        document.getElementById("modalQuarto").style.display = "block";
+    }
+
+    function fecharModal() {
+        document.getElementById("modalQuarto").style.display = "none";
+    }
+
+    // Fecha o modal se o usuário clicar fora da caixa branca
+    window.onclick = function(event) {
+        var modal = document.getElementById("modalQuarto");
+        if (event.target == modal) {
+            fecharModal();
+        }
+    }
+</script>
+
+</body>
+</html>
